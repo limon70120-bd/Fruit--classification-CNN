@@ -1,0 +1,46 @@
+Fruit Image Classification – Classification Report
+============================================================
+
+                      precision    recall  f1-score   support
+
+         Apple Red 1       0.93      1.00      0.96       164
+         Apple Red 2       1.00      0.84      0.91       164
+      Apple Golden 1       1.00      0.95      0.97       160
+Apple Granny Smith 1       1.00      1.00      1.00       164
+    Apple Braeburn 1       0.71      1.00      0.83       164
+            Banana 1       1.00      1.00      1.00       166
+        Banana Red 1       1.00      1.00      1.00       166
+        Strawberry 1       1.00      1.00      1.00       164
+        Strawberry 2       1.00      1.00      1.00        88
+         Blueberry 1       1.00      1.00      1.00       154
+        Blackberry 1       1.00      1.00      1.00       150
+         Raspberry 1       1.00      1.00      1.00       166
+            Cherry 1       1.00      1.00      1.00       164
+       Cherry Sour 1       1.00      1.00      1.00       150
+             Grape 1       1.00      1.00      1.00       155
+        Grape Blue 1       1.00      1.00      1.00       328
+       Grape White 1       1.00      1.00      1.00       166
+            Orange 1       1.00      1.00      1.00       160
+             Lemon 1       1.00      1.00      1.00       164
+         Mandarine 1       1.00      1.00      1.00       166
+   Grapefruit Pink 1       1.00      1.00      1.00       166
+             Mango 1       1.00      1.00      1.00       166
+         Pineapple 1       1.00      1.00      1.00       166
+            Papaya 1       1.00      1.00      1.00       164
+             Guava 1       1.00      1.00      1.00       166
+              Kiwi 1       0.95      1.00      0.97       156
+            Lychee 1       1.00      1.00      1.00       166
+             Peach 1       0.99      1.00      1.00       164
+              Plum 1       1.00      1.00      1.00       151
+         Nectarine 1       1.00      0.73      0.85       164
+           Apricot 1       1.00      1.00      1.00       164
+              Pear 1       1.00      1.00      1.00       164
+          Pear Red 1       1.00      1.00      1.00       222
+        Watermelon 1       1.00      1.00      1.00       157
+       Pomegranate 1       1.00      0.94      0.97       164
+           Avocado 1       1.00      1.00      1.00       143
+               Fig 1       1.00      1.00      1.00       234
+
+            accuracy                           0.99      6200
+           macro avg       0.99      0.99      0.99      6200
+        weighted avg       0.99      0.99      0.99      6200
